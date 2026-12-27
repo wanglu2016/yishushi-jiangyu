@@ -5,7 +5,7 @@ sh tools/qushu.sh    # 取原始数据和字体，约 1.7 GB，放在仓库旁�
 sh tools/zuo.sh      # 做数据、套页、裁字体、打包，中间结果在 ../work
 ```
 
-要装：`pip install pandas numpy scipy opencc-python-reimplemented fonttools brotli playwright pillow`。预览图：在仓库根目录 `python3 -m http.server 8123`，再跑 `python3 tools/preview.py`。
+要装：`pip install pandas numpy scipy opencc-python-reimplemented fonttools brotli playwright pillow`。预览图：在仓库根目录 `python3 -m http.server 8123`，再跑 `python3 tools/preview.py`；看法页的十七张备用图跑 `python3 tools/kftu.py`。
 
 | 脚本 | 做什么 |
 | --- | --- |
@@ -18,7 +18,7 @@ sh tools/zuo.sh      # 做数据、套页、裁字体、打包，中间结果在
 | `zuoci.py`、`zuoci2.py` | 数五十三部画史里的名字；数现代艺术博物馆的展览 |
 | `chifu.py`、`chifu2.py` | 从尺寸说明里读出高和宽，按原大铺开 |
 | `dutu.py` | “读图”里的全部数字 |
-| `pages.py`、`fonts.py`、`preview.py`、`zip.py` | 套页面外壳、裁字体、拍预览、打离线包 |
+| `pages.py`、`fonts.py`、`kftu.py`、`preview.py`、`zip.py` | 套页面外壳、裁字体、拍看法备用图、拍预览、打离线包 |
 
 ## 想改内容
 
