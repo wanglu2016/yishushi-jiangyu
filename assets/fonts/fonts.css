@@ -1,0 +1,4 @@
+/* 明：Cactus Classical Serif 仿明体；黑：思源黑体。都是 SIL OFL 1.1，按用字裁剪 */
+@font-face{font-family:Mingti;src:url(ming.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Heiti;font-weight:400;src:url(hei-400.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Heiti;font-weight:700;src:url(hei-700.woff2) format("woff2");font-display:swap}
